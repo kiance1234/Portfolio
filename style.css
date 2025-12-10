@@ -1,0 +1,114 @@
+/* GENERAL STYLES */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f9f9f9;
+    color: #222;
+}
+h1, h2, h3 {
+    margin: 10px 0;
+}
+p {
+    line-height: 1.6;
+    margin: 10px 0;
+}
+a { color: #28a745; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* NAVBAR */
+nav {
+    background: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    position: relative;
+    z-index: 10;
+}
+nav h1 { font-size: 24px; }
+.hamburger { font-size: 28px; cursor: pointer; }
+.menu {
+    position: absolute;
+    top: 60px;
+    right: 10px;
+    background: white;
+    border: 2px solid black;
+    border-radius: 8px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    width: 180px;
+    z-index: 10;
+}
+.menu button {
+    margin: 5px 0;
+    padding: 10px;
+    font-weight: bold;
+    background: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.menu button:hover { background: #1e7e34; }
+
+/* HERO / HOME */
+.hero { text-align: center; padding: 40px 20px; background: #e9f7ef; }
+.hero h2 { font-size: 28px; margin-bottom: 10px; }
+.hero .highlight { color: none; }
+.hero .subtitle { font-size: 20px; color: #555; margin-top: 10px; }
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+/* SECTIONS */
+.card {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    opacity: 0;
+    transition: opacity 0.6s ease;
+}
+.fade-in { opacity: 1; }
+.about-list, .hobby-list, .skill-list { margin: 15px 0; }
+.about-list p, .hobby-list li, .skill-list li { margin: 5px 0; }
+
+/* FEEDBACK FORM */
+form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+form button {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+}
+form button:hover { background: #1e7e34; }
+
+/* FOOTER */
+footer { background: black; color: white; text-align: center; padding: 15px; }
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    nav { flex-direction: column; align-items: flex-start; padding: 10px; }
+    .menu { width: 100%; right: 0; }
+    .hero { padding: 30px 10px; }
+    .hero h2 { font-size: 22px; }
+    .hero .subtitle { font-size: 16px; }
+    .profile-pic { width: 120px; height: 120px; }
+    .card { margin: 20px 10px; padding: 15px; }
+}
+.hidden { display: none; }

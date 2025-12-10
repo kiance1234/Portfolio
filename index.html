@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kim Magbamua | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav>
+        <h1>My Portfolio</h1>
+        <div class="hamburger" id="hamburger">☰</div>
+        <div id="menu" class="menu hidden">
+            <button class="nav-link" data-section="home">🏠 Home</button>
+            <button class="nav-link" data-section="about">👤 About Me</button>
+            <button class="nav-link" data-section="resume">📄 Resume</button>
+            <button class="nav-link" data-section="projects">💻 Projects</button>
+            <button class="nav-link" data-section="feedback">✉️ Feedback</button>
+        </div>
+    </nav>
+
+    <!-- HOME / HERO -->
+    <section id="home" class="hero">
+        <img class="profile-pic" src="Images/5f4a4d2d-d65e-4ec7-9032-ab578e2ddc8f.jpg" alt="Profile">
+        <h2>Hello, I'm <span class="highlight">Kim Magbamua</span> and Welcome to my Website</h2>
+        <p class="subtitle">BS Information Technology Student</p>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="card hidden">
+        <h2>About Me</h2>
+        <p class="about-intro">
+            Hello! I'm <strong>Kim Magbamua</strong>, a motivated BS Information Technology student passionate
+            about programming, web development, and solving real-world tech problems.  
+            I enjoy learning new technologies and continuously improving my skills.
+        </p>
+
+        <h3>Personal Information</h3>
+        <div class="about-list">
+            <p><strong>Full Name:</strong> Kim Magbamua</p>
+            <p><strong>Age:</strong> 19</p>
+            <p><strong>Birthdate:</strong> May 05, 2006</p>
+            <p><strong>Gender:</strong> Male</p>
+            <p><strong>Address:</strong> Brgy. Man-it, Passi City, Iloilo, Philippines</p>
+            <p><strong>Civil Status:</strong> Single</p>
+            <p><strong>Citizenship:</strong> Filipino</p>
+            <p><strong>Language:</strong> Tagalog, Hiligaynon, English</p>
+        </div>
+
+        <h3>Hobbies & Interests</h3>
+        <ul class="hobby-list">
+            <li>Watching Movies</li>
+            <li>Reading Manga</li>
+            <li>Playing Video Games</li>
+            <li>Listening to Music</li>
+            <li>Watching Anime</li>
+        </ul>
+    </section>
+
+    <!-- RESUME -->
+    <section id="resume" class="card hidden">
+        <h2>Resume</h2>
+        <h3>🎓 Educational Attainment</h3>
+        <p><strong>TERTIARY:</strong> BS Information Technology – WVSU Pototan Campus (2025-2028)</p>
+        <p><strong>SENIOR HIGH:</strong> Duenas General Comprehensive High School (2022-2025)</p>
+        <p><strong>JUNIOR HIGH:</strong> Man-it Integrated School (2017-2022)</p>
+        <p><strong>ELEMENTARY:</strong> Man-it Integrated School (2011-2017)</p>
+
+        <h3>🧠 Skills</h3>
+        <ul class="skill-list">
+            <li>HTML & CSS</li>
+            <li>Java Programming</li>
+            <li>Python Programming</li>
+            <li>Responsive Web Design</li>
+            <li>Problem Solving</li>
+        </ul>
+
+        <h3>📞 Contact</h3>
+        <p>Email: <a href="mailto:kimmagbanua0505@gmail.com">kimmagbanua0505@gmail.com</a></p>
+        <p>Contact Number: 09852898424</p>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="card hidden">
+        <h2>Programming / Software Projects</h2>
+        <p><strong>✔ Simple Portfolio Website</strong><br>A basic responsive portfolio built using HTML, CSS, and JS.</p>
+        <p><strong>✔ Java Grade Calculator</strong><br>A Java program that computes student grades and outputs results.</p>
+        <p><strong>✔ CSS Layout Practice</strong><br>A webpage focused on modern layout techniques (Flexbox & Grid).</p>
+        <p><strong>✔ Pythion Calculator</strong><br>console-based or GUI calculator using Tkinter.</p>
+        <p><strong>✔ To-Do List Application</strong><br>A simple task management app using Python or JavaScript.</p>
+        <p><strong>✔ Bank Management System</strong><br>A console program for managing bank accounts.</p>
+        <p><strong>✔ Mini Games</strong><br>Tic Tac Toe, Snake, or Guess the Number in Python or Java.</p>
+    </section>
+
+    <!-- FEEDBACK -->
+    <section id="feedback" class="card hidden">
+        <h2>Feedback</h2>
+        <p>You can send feedback directly via email: <a href="mailto:kimmagbanua0505@gmail.com">kimmagbanua0505@gmail.com</a></p>
+        <form id="feedbackForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="4" placeholder="Your Message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        © 2025 Kim Magbamua
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
